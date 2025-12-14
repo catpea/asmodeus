@@ -1,0 +1,40 @@
+{
+  "name": "asmodeus",
+  "version": "1.0.0",
+  "description": "Zero-dependency Firefox addon development tool - hot reload without npm supply chain risks",
+  "type": "module",
+  "bin": {
+    "asmodeus": "./bin/asmodeus.js"
+  },
+  "main": "./lib/rdp-client.js",
+  "exports": {
+    ".": "./lib/rdp-client.js",
+    "./rdp-client": "./lib/rdp-client.js"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node lib/test-rdp.js"
+  },
+  "keywords": [
+    "firefox",
+    "addon",
+    "webextension",
+    "development",
+    "hot-reload",
+    "rdp",
+    "remote-debugging",
+    "zero-dependencies",
+    "no-npm",
+    "supply-chain-security"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
