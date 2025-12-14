@@ -1,6 +1,6 @@
 {
   "name": "asmodeus",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Zero-dependency Firefox addon development tool - hot reload without npm supply chain risks",
   "type": "module",
   "bin": {
@@ -33,7 +33,6 @@
     "no-npm",
     "supply-chain-security"
   ],
-
   "author": "catpea (https://github.com/catpea)",
   "license": "MIT",
   "repository": {
@@ -48,7 +47,6 @@
     "type": "github",
     "url": "https://github.com/sponsors/catpea"
   },
-
   "engines": {
     "node": ">=16.0.0"
   }
